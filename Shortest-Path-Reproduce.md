@@ -1,12 +1,13 @@
 Loss Function Hyperparameters
 - finite_diff_sch: [C, B]
-- h_exp: [-0.2, -0.25, -0.33, -0.5, -1] (Not implemented) 
-- h_schedule: [True, False] (Not implemented)
+- h_exp: [-0.2, -0.25, -0.33, -0.5, -1]  
+- h_schedule: [True, False] 
+- weight initialization from MSE model (Not implemented)
 
 Model Hyperparameters
 - epochs: [30, 50]
 - lr
 - lr_scheduler: [True, False]
-- momentum? 
-- early_stopping?
+- momentum? (Not implemented)
+- early_stopping? (Not implemented)
 
