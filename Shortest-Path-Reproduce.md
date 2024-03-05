@@ -15,3 +15,8 @@ Other
 - multiple random initializations (Not implemented)
 - weight initialization from MSE model (Not implemented)
 - weighted combination of SPO and DSL (Not implemented)
+
+Problems:
+- Why is val regret the same as test regret?
+
+Suggestions:
