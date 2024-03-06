@@ -7,6 +7,7 @@ Notes:
 6. Best example of notebook code for an end to end example of running dsl/PyEPO SPO code can be found in in notebooks/dsl_icml_numerical_reproduce.ipynb file
    * notebooks/03 Training and Testing.ipynb also contains examples of running other loss functions
    * notebooks/dsl_icml_numerical_test.ipynb contains notebook examples verifying functions probably work for reproducing icml examples
+7. Examples of data simulated to run results can be found in data/simulation for icml and shortest path examples.
 
 ## Reproducing icml code
 * dsl_icml_reproduce.py - programmatically runs an experiment for a given set of configurations. It relies on data already existing and the following files
