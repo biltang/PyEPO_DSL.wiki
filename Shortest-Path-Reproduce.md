@@ -9,12 +9,12 @@ Model Hyperparameters
 - lr
 - lr_scheduler: [True, False]
 - momentum? (Not implemented)
-- early_stopping? (Not implemented)
+- early_stopping?
 - initialization
 
 Other
 - multiple random initializations (Not implemented)
-- weight initialization from MSE model (Not implemented)
+- weight initialization from MSE model 
 - weighted combination of SPO and DSL (Not implemented)
 
 Suggestions:
