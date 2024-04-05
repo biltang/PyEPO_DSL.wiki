@@ -17,4 +17,30 @@ Other
 - weight initialization from MSE model 
 - weighted combination of SPO and DSL (Not implemented)
 
-Suggestions:
+# Suggestions:
+## Short Term Code
+No noise for eval test
+Out of sample - 10000,20000 examples
+Evaluate the oracle with plug in/true plugin
+100 trials
+
+## Long Term Papers
+- Find example where normal approaches wouldn’t work - existing methods not solvable
+- Newsvendor with 2 inventory levels
+- When is it better or worse - what benchmarks really measure that? = what are the best benchmark
+
+## Long Term Experiment Changes
+- Smaller shortest path 
+   - 3x3
+   - 1x1
+- Different Data generation
+   - Gaussian Data
+   - Expoenntial Data from ICML experiment (asymmetric)
+
+## Long Term Code Fixes
+- Multiple initial starting points
+- Solution Caching
+- Refactor Code
+- Allow for experiment running with a particular set of parameters
+- Code to easily pull in and summarize experiment results
+
