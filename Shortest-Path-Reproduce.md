@@ -20,9 +20,9 @@ Other
 # Suggestions:
 ## Short Term Code
 - No noise for eval test
-- Out of sample - 10000,20000 examples
+- Out of sample - 20000 examples [implemented]
 - Evaluate the oracle with plug in/true plugin
-- 100 trials
+- 100 trials [implemented]
 
 ## Long Term Papers
 - Find example where normal approaches wouldn’t work - existing methods not solvable
